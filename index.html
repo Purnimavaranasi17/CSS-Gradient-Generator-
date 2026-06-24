@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Gradient Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CSS Gradient Generator</h1>
+        
+        <div class="controls">
+            <div class="control-group">
+                <label>Colors</label>
+                <div class="color-inputs">
+                    <input type="color" id="color1" value="#ff007f">
+                    <input type="color" id="color2" value="#7f00ff">
+                </div>
+            </div>
+            
+            <button id="random-btn" type="button">🎲 Randomize Colors</button>
+
+            <div class="control-group">
+                <label>Direction</label>
+                <select id="direction">
+                    <option value="to right">Left to Right</option>
+                    <option value="to left">Right to Left</option>
+                    <option value="to bottom">Top to Bottom</option>
+                    <option value="to top">Bottom to Top</option>
+                    <option value="to bottom right">Diagonal (Top-Left to Bottom-Right)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="output-box">
+            <textarea id="css-code" readonly>background: linear-gradient(to right, #ff007f, #7f00ff);</textarea>
+            <button id="copy-btn">Copy CSS</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
