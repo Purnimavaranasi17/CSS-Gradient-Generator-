@@ -1,0 +1,1 @@
+The CSS Gradient Generator is an interactive, frontend web application designed to help developers and UI designers create, preview, and export custom CSS linear gradients on the fly. Instead of manually writing syntax rules or guessing hex codes, users can visually craft background styles with instant
